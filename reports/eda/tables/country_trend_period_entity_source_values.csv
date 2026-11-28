@@ -1,0 +1,201 @@
+country,period,source_value
+australia,2019,6.17
+australia,2020,3.87
+australia,2021,4.49
+australia,2022,7.58
+australia,2023,6.61
+australia,2024,7.39
+australia,2025,5.99
+australia,2026_jan_jul,6.43
+cambodia,2019,0.0
+cambodia,2020,0.0
+cambodia,2021,9.43
+cambodia,2022,48.04
+cambodia,2023,65.54
+cambodia,2024,294.12
+cambodia,2025,311.97
+cambodia,2026_jan_jul,942.86
+canada,2019,3.93
+canada,2020,2.12
+canada,2021,2.02
+canada,2022,2.69
+canada,2023,3.73
+canada,2024,2.19
+canada,2025,1.92
+canada,2026_jan_jul,3.34
+china,2019,2.73
+china,2020,2.73
+china,2021,3.29
+china,2022,3.77
+china,2023,7.71
+china,2024,9.34
+china,2025,5.97
+china,2026_jan_jul,4.3
+france,2019,2.33
+france,2020,2.12
+france,2021,3.52
+france,2022,2.73
+france,2023,3.0
+france,2024,3.95
+france,2025,2.3
+france,2026_jan_jul,14.51
+germany,2019,3.06
+germany,2020,3.69
+germany,2021,3.08
+germany,2022,3.44
+germany,2023,5.09
+germany,2024,2.99
+germany,2025,2.97
+germany,2026_jan_jul,3.61
+ghana,2019,5.97
+ghana,2020,5.41
+ghana,2021,5.45
+ghana,2022,5.99
+ghana,2023,7.61
+ghana,2024,5.74
+ghana,2025,19.07
+ghana,2026_jan_jul,28.44
+india,2019,6.8
+india,2020,10.04
+india,2021,13.14
+india,2022,16.21
+india,2023,19.81
+india,2024,26.3
+india,2025,33.3
+india,2026_jan_jul,36.44
+indonesia,2019,2.52
+indonesia,2020,5.05
+indonesia,2021,2.93
+indonesia,2022,3.82
+indonesia,2023,5.73
+indonesia,2024,12.07
+indonesia,2025,16.19
+indonesia,2026_jan_jul,32.58
+japan,2019,2.02
+japan,2020,3.31
+japan,2021,4.52
+japan,2022,2.81
+japan,2023,3.62
+japan,2024,2.14
+japan,2025,4.3
+japan,2026_jan_jul,3.65
+myanmar,2019,0.0
+myanmar,2020,5.11
+myanmar,2021,2.44
+myanmar,2022,12.25
+myanmar,2023,92.79
+myanmar,2024,131.83
+myanmar,2025,117.72
+myanmar,2026_jan_jul,105.87
+nigeria,2019,14.72
+nigeria,2020,10.59
+nigeria,2021,10.1
+nigeria,2022,11.92
+nigeria,2023,12.18
+nigeria,2024,19.17
+nigeria,2025,19.68
+nigeria,2026_jan_jul,18.56
+north korea,2019,12.17
+north korea,2020,63.83
+north korea,2021,62.95
+north korea,2022,139.91
+north korea,2023,167.42
+north korea,2024,110.31
+north korea,2025,187.68
+north korea,2026_jan_jul,113.84
+pakistan,2019,10.15
+pakistan,2020,9.46
+pakistan,2021,8.99
+pakistan,2022,11.67
+pakistan,2023,5.97
+pakistan,2024,10.12
+pakistan,2025,25.68
+pakistan,2026_jan_jul,14.78
+philippines,2019,7.04
+philippines,2020,12.93
+philippines,2021,7.6
+philippines,2022,13.28
+philippines,2023,21.67
+philippines,2024,20.31
+philippines,2025,25.95
+philippines,2026_jan_jul,14.15
+russia,2019,4.16
+russia,2020,5.74
+russia,2021,20.28
+russia,2022,8.26
+russia,2023,8.85
+russia,2024,7.91
+russia,2025,11.25
+russia,2026_jan_jul,6.72
+singapore,2019,9.7
+singapore,2020,5.84
+singapore,2021,12.34
+singapore,2022,8.45
+singapore,2023,9.66
+singapore,2024,15.45
+singapore,2025,20.07
+singapore,2026_jan_jul,12.42
+south africa,2019,5.96
+south africa,2020,5.11
+south africa,2021,7.75
+south africa,2022,8.26
+south africa,2023,6.65
+south africa,2024,9.4
+south africa,2025,9.9
+south africa,2026_jan_jul,18.06
+south korea,2019,1.59
+south korea,2020,2.27
+south korea,2021,4.23
+south korea,2022,6.48
+south korea,2023,5.67
+south korea,2024,5.03
+south korea,2025,7.3
+south korea,2026_jan_jul,8.75
+thailand,2019,0.0
+thailand,2020,8.85
+thailand,2021,5.63
+thailand,2022,5.88
+thailand,2023,31.03
+thailand,2024,32.28
+thailand,2025,70.66
+thailand,2026_jan_jul,50.91
+ukraine,2019,4.84
+ukraine,2020,6.48
+ukraine,2021,20.28
+ukraine,2022,6.63
+ukraine,2023,9.15
+ukraine,2024,7.33
+ukraine,2025,5.54
+ukraine,2026_jan_jul,7.77
+united arab emirates,2019,10.86
+united arab emirates,2020,8.42
+united arab emirates,2021,10.59
+united arab emirates,2022,10.67
+united arab emirates,2023,11.08
+united arab emirates,2024,14.45
+united arab emirates,2025,15.23
+united arab emirates,2026_jan_jul,18.13
+united kingdom,2019,5.16
+united kingdom,2020,4.87
+united kingdom,2021,5.36
+united kingdom,2022,4.99
+united kingdom,2023,6.02
+united kingdom,2024,6.91
+united kingdom,2025,6.03
+united kingdom,2026_jan_jul,4.74
+united states,2019,2.35
+united states,2020,1.83
+united states,2021,2.34
+united states,2022,1.93
+united states,2023,2.37
+united states,2024,2.82
+united states,2025,2.66
+united states,2026_jan_jul,2.5
+vietnam,2019,0.0
+vietnam,2020,2.44
+vietnam,2021,0.0
+vietnam,2022,3.41
+vietnam,2023,15.32
+vietnam,2024,10.29
+vietnam,2025,36.38
+vietnam,2026_jan_jul,7.88

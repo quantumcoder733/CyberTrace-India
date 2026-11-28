@@ -1,0 +1,4 @@
+tone,count,mean,median,minimum,maximum
+negative,19507,7.527451684010868,8.0,2.0,9.0
+neutral,118,5.88135593220339,6.0,2.0,8.0
+positive,4478,6.743188923626619,7.0,1.0,8.0

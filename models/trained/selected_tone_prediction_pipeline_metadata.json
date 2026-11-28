@@ -1,0 +1,29 @@
+{
+  "selected_algorithm": "LinearSVC",
+  "selected_parameters": {
+    "C": 10.0,
+    "class_weight": "balanced",
+    "dual": "auto",
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "loss": "squared_hinge",
+    "max_iter": 20000,
+    "multi_class": "ovr",
+    "penalty": "l2",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0
+  },
+  "feature_count": 815,
+  "classes": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "fit_scope": "labeled training rows through 2023 only",
+  "verified_against_phase_06_matrix": true,
+  "maximum_matrix_difference": 0.0,
+  "raw_test_predictions_reproduced": true,
+  "documented_test_metrics_reproduced": true,
+  "decision_scores_are_probabilities": false
+}

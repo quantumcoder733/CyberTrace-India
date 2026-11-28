@@ -1,0 +1,22 @@
+dataset,dataset_kind,rows,columns,memory_usage_bytes,observation_unit,interpretation_note
+data/cities.csv,supporting aggregate / research table,58,4,4785,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/continents.csv,supporting aggregate / research table,6,4,619,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/countries.csv,supporting aggregate / research table,31,4,2654,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/country_tone.csv,supporting aggregate / research table,17,4,1524,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/country_trend.csv,supporting aggregate / research table,25,9,3173,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/cybercrime-news-sample.csv,news_articles,24600,16,21129510,article metadata record; not a verified incident,"Counts describe records in the media sample, not actual cybercrime incidence, complaints, victims, or transactions."
+data/monthly.csv,supporting aggregate / research table,91,4,7412,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/official/i4c_financial_fraud_aggregates.csv,i4c,6,11,4138,qualified aggregate statement,"Values retain their source period, qualifier, unit, and source system; they are not an annual time series."
+data/official/ncrb_crime_heads_2020_2024.csv,ncrb_crime_head,35,7,6391,crime-head-year registered-case count or official subtotal,Rows marked as subtotals/totals are not additional crime-head categories.
+data/official/ncrb_state_wise_2020_2024.csv,ncrb_state,39,10,7183,State/UT-year registered-case count or official subtotal,NCRB registered cases are not individual complaints or transactions.
+data/organisations.csv,supporting aggregate / research table,60,2,4103,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/patent_cpc.csv,supporting aggregate / research table,4,2,376,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/patent_offices.csv,supporting aggregate / research table,11,2,781,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/patents_by_year.csv,supporting aggregate / research table,19,3,588,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/processed/cybercrime_cleaned.csv,news_articles,24600,24,24628179,article metadata record; not a verified incident,"Counts describe records in the media sample, not actual cybercrime incidence, complaints, victims, or transactions."
+data/research_by_year.csv,supporting aggregate / research table,26,4,964,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/states_india.csv,supporting aggregate / research table,35,4,3034,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/states_us.csv,supporting aggregate / research table,49,4,4126,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/themes.csv,supporting aggregate / research table,182,4,20195,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/tone_by_year.csv,supporting aggregate / research table,24,3,1876,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.
+data/top_papers.csv,supporting aggregate / research table,25,7,9498,as documented by this source's rows and columns,This table is profiled independently; its counts are not assumed comparable.

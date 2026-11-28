@@ -1,0 +1,10 @@
+actual,predicted,records
+negative,negative,6332
+negative,positive,652
+negative,neutral,270
+neutral,negative,22
+neutral,positive,13
+neutral,neutral,2
+positive,negative,881
+positive,positive,448
+positive,neutral,106

@@ -1,0 +1,501 @@
+value,article_count
+maharashtra,750
+uttar pradesh,552
+delhi,523
+telangana,357
+karnataka,257
+singapore,207
+rajasthan,206
+haryana,197
+jharkhand,186
+bihar,176
+gujarat,174
+new york,155
+tamil nadu,138
+california,136
+dubai,126
+hong kong,108
+madhya pradesh,108
+punjab,101
+england,83
+uttarakhand,82
+texas,81
+andhra pradesh,79
+washington,79
+london,76
+meta,76
+west bengal,75
+lagos,74
+florida,73
+odisha,73
+massachusetts,70
+beijing,65
+federal capital territory,63
+kerala,61
+moscow,61
+new south wales,60
+assam,51
+georgia,49
+paris,49
+nevada,46
+centre,45
+himachal pradesh,37
+scotland,36
+greater accra region,34
+chungcheongbuk-do,32
+bangkok,31
+illinois,31
+pennsylvania,31
+alabama,30
+victoria,29
+chhattisgarh,28
+jakarta,28
+tennessee,27
+colorado,26
+jammu and kashmir,26
+metro manila,26
+new jersey,26
+ohio,26
+ontario,26
+michigan,24
+seoul,24
+virginia,24
+geneva,20
+indiana,20
+north carolina,20
+goa,19
+wales,19
+iowa,18
+west virginia,18
+missouri,17
+west,17
+islamabad capital territory,16
+maryland,16
+south holland,16
+bagmati province,15
+phnom penh,15
+chandigarh,14
+wisconsin,14
+abu dhabi,13
+connecticut,13
+oklahoma,13
+oregon,13
+sindh,13
+south,12
+berlin,11
+maine,11
+mississippi,11
+nairobi county,11
+south carolina,11
+tak,11
+tokyo,11
+vienna,11
+aargau,10
+western australia,10
+arizona,9
+australian capital territory,9
+british columbia,9
+caribbean,9
+delaware,9
+estado do ceara,9
+montana,9
+new mexico,9
+shanghai,9
+utah,9
+aichi,8
+auvergne rhone alpes,8
+chiriqui province,8
+hanoi,8
+kentucky,8
+ljubljana,8
+mizoram,8
+north brabant,8
+queensland,8
+tel aviv,8
+arkansas,7
+bavaria,7
+changwat nan,7
+cork,7
+dhaka division,7
+grand est,7
+nebraska,7
+north rhine westphalia,7
+northern ireland,7
+ogun state,7
+western cape,7
+zurich,7
+bali,6
+barcelona,6
+brussels,6
+delta,6
+enugu state,6
+falcon,6
+grisons,6
+innlandet,6
+kano,6
+manchester,6
+minnesota,6
+national capital region,6
+oyo,6
+pirkanmaa,6
+south dakota,6
+veneto,6
+central,5
+county dublin,5
+johannesburg,5
+kansas,5
+kuala lumpur,5
+kwara,5
+kwazulu natal,5
+lisbon,5
+liverpool,5
+nova scotia,5
+rivers state,5
+state of hessen,5
+western province,5
+auckland,4
+catalonia,4
+county louth,4
+hawaii,4
+kashmir,4
+khyber pakhtunkhwa,4
+louisiana,4
+lower austria,4
+madrid,4
+minas gerais,4
+montreal,4
+nelson,4
+north,4
+oyo state,4
+quebec,4
+riyadh province,4
+tasmania,4
+tehran,4
+tripura,4
+viken,4
+wellington,4
+akwa ibom state,3
+al asimah governate,3
+alberta,3
+anambra,3
+aosta valley,3
+bamako capital district,3
+benue,3
+bucharest,3
+budapest fovaros,3
+calabarzon,3
+central division,3
+county donegal,3
+cross river,3
+dar es salaam,3
+emilia romagna,3
+gelderland,3
+ibaraki,3
+ile de france,3
+kaduna,3
+kharkiv oblast,3
+kwara state,3
+ladakh,3
+nagaland,3
+new hampshire,3
+nisava district,3
+north west,3
+nouvelle aquitaine,3
+osun,3
+osun state,3
+prague,3
+rhode island,3
+saint petersburg,3
+saskatchewan,3
+st andrew parish,3
+taipei,3
+tyrol,3
+utrecht,3
+adis abeba astedader,2
+algiers province,2
+ashanti region,2
+baden wurttemberg,2
+baghdad,2
+basel stadt,2
+bern,2
+british virgin islands,2
+campania,2
+carinthia,2
+central jutland,2
+central region,2
+central visayas,2
+centre val de loire,2
+charlotte,2
+cordillera administrative region,2
+dakar,2
+doha,2
+ekiti,2
+enugu,2
+gaza strip,2
+george town,2
+helsinki,2
+ho chi minh city,2
+imo,2
+isle of man,2
+kandal,2
+kent,2
+lombardy,2
+lower saxony,2
+lublin voivodeship,2
+lucerne,2
+lugo,2
+malacca,2
+manipur,2
+masovian voivodeship,2
+meghalaya,2
+mexico city,2
+new brunswick,2
+north dakota,2
+north east,2
+north holland,2
+northern territory,2
+ondo state,2
+oxfordshire,2
+pernambuco,2
+pichincha province,2
+rio grande,2
+rogaland,2
+rome,2
+sabah,2
+saint michael,2
+salzburg,2
+santiago metropolitan region,2
+saxony,2
+sichuan sheng,2
+sihanoukville,2
+sofia city province,2
+somerset,2
+south australia,2
+south district,2
+st james parish,2
+staffordshire,2
+stockholm,2
+suffolk,2
+surrey,2
+ternopil oblast,2
+tokushima,2
+upper austria,2
+vermont,2
+west java,2
+west yorkshire,2
+wiesbaden,2
+yangon region,2
+yunnan,2
+abia,1
+adamawa,1
+aden,1
+alaska,1
+amman,1
+andaman and nicobar islands,1
+ankara,1
+annaba province,1
+arunachal pradesh,1
+auvergne-rhone-alpes,1
+azad kashmir,1
+bahia,1
+balochistan,1
+banten,1
+basel-landschaft,1
+benghazi district,1
+birmingham,1
+biscay,1
+blekinge county,1
+bourgogne franche comte,1
+bristol,1
+brittany,1
+brunei muara district,1
+buenos aires province,1
+burgas,1
+cairo,1
+capital district,1
+capital region of denmark,1
+capital territory,1
+central district,1
+central luzon,1
+central west region,1
+chiang mai,1
+chuy region,1
+coimbra district,1
+copenhagen,1
+county laois,1
+county offaly,1
+cross river state,1
+daejeon,1
+davao,1
+davao region,1
+derbyshire,1
+devon,1
+dodoma region,1
+doncaster,1
+dorset,1
+down,1
+dushanbe,1
+east kalimantan,1
+east sussex,1
+eastern cape,1
+ebonyi state,1
+edinburgh,1
+escuintla department,1
+essex,1
+federal district,1
+fingal county,1
+flanders,1
+fribourg,1
+fujian,1
+fukuoka,1
+galway,1
+gauteng,1
+gibraltar,1
+gilgit baltistan,1
+gyeonggi-do,1
+halland county,1
+hamilton,1
+herat,1
+hidalgo,1
+hokkaido,1
+hubei,1
+hunan,1
+idaho,1
+imo state,1
+incheon,1
+ivano-frankivsk oblast,1
+jarva county,1
+jiangsu,1
+jiangxi,1
+johor,1
+jonkoping county,1
+kahramanmaras,1
+khorasan province,1
+kilimanjaro region,1
+kisumu county,1
+kochi,1
+kogi,1
+kumamoto,1
+kuyavian pomeranian voivodeship,1
+kwazulu-natal,1
+kyiv oblast,1
+kyoto,1
+la vega province,1
+laguna,1
+lagunes,1
+lakshadweep,1
+lapland,1
+leeds,1
+liaoning,1
+lima region,1
+limassol,1
+lipetskaya oblast,1
+lodz voivodeship,1
+lusaka province,1
+macau,1
+machakos county,1
+madang province,1
+makkah province,1
+manawatu wanganui,1
+manitoba,1
+marrakesh-safi,1
+mary region,1
+mendoza province,1
+merseyside,1
+mindanao,1
+moca,1
+mombasa county,1
+muscat governorate,1
+mwanza region,1
+naples,1
+nasarawa,1
+national capital district,1
+niger state,1
+nord kivu,1
+north district,1
+northeast,1
+northern region,1
+novosibirsk oblast,1
+occitanie,1
+odessa oblast,1
+ondo,1
+oran province,1
+orkney,1
+osaka,1
+oslo,1
+padua,1
+paphos,1
+persian gulf,1
+piedmont,1
+pondicherry,1
+provence alpes cote d azur,1
+province of messina,1
+province of pampanga,1
+provincia de alajuela,1
+puducherry,1
+rabat,1
+razavi khorasan,1
+rhineland palatinate,1
+rio de janeiro,1
+saarland,1
+saitama,1
+samara oblast,1
+san juan,1
+santa catarina,1
+santa fe,1
+santander,1
+santarem district,1
+sao paulo,1
+sardinia,1
+schaffhausen,1
+schleswig holstein,1
+schleswig-holstein,1
+selangor,1
+shan,1
+shan state,1
+shandong,1
+sicily,1
+siem reap,1
+soccsksargen,1
+songkhla,1
+south east district,1
+south moravian region,1
+southeast,1
+southern district,1
+southern province,1
+southern region,1
+st thomas,1
+state of bahia,1
+state of sao paulo,1
+taraba,1
+tbilisi,1
+thessaloniki,1
+tianjin,1
+tobago,1
+trentino alto adige,1
+trnavsky kraj,1
+tuscany,1
+udon thani,1
+umbria,1
+upper east region,1
+valle del cauca,1
+var,1
+vas county,1
+vastra gotaland county,1
+vaud,1
+vientiane,1
+virgin islands,1
+volgograd oblast,1
+vosges,1
+waikato,1
+walsall,1
+west midlands,1
+west pomeranian voivodeship,1
+western visayas,1
+wyoming,1
+xinjiang,1
+yorkshire,1
+zakarpattia oblast,1
+zala,1
+zaporizhzhia oblast,1
+zhejiang,1

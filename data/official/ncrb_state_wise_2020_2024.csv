@@ -1,0 +1,40 @@
+state_ut,region_type,cases_2020,cases_2021,cases_2022,cases_2023,cases_2024,population_2024_lakhs,crime_rate_2024_per_lakh,chargesheeting_rate_2024
+Andhra Pradesh,State,1899,1875,2341,2341,2528,534.0,4.7,28.6
+Arunachal Pradesh,State,30,47,14,24,78,15.8,4.9,7.7
+Assam,State,3530,4846,1733,909,408,361.6,1.1,17.6
+Bihar,State,1512,1413,1621,4450,6380,1292.1,4.9,61.9
+Chhattisgarh,State,297,352,439,473,660,306.4,2.2,76.3
+Goa,State,40,36,90,86,77,15.9,4.9,6.8
+Gujarat,State,1283,1536,1417,1995,1592,726.5,2.2,56.6
+Haryana,State,656,622,681,751,1815,306.9,5.9,55.6
+Himachal Pradesh,State,98,70,77,127,148,75.2,2.0,62.5
+Jharkhand,State,1204,953,967,1079,1423,401.3,3.5,54.8
+Karnataka,State,10741,8136,12556,21889,21993,682.6,32.2,22.1
+Kerala,State,426,626,773,3295,2962,359.7,8.2,34.2
+Madhya Pradesh,State,699,589,826,685,1081,879.5,1.2,86.2
+Maharashtra,State,5496,5562,8249,8103,9922,1276.8,7.8,32.7
+Manipur,State,79,67,18,3,5,32.6,0.2,
+Meghalaya,State,142,107,75,64,97,33.9,2.9,3.9
+Mizoram,State,13,30,1,31,50,12.5,4.0,84.4
+Nagaland,State,8,8,4,2,14,22.6,0.6,20.0
+Odisha,State,1931,2037,1983,2348,2501,466.6,5.4,17.4
+Punjab,State,378,551,697,511,888,309.9,2.9,48.1
+Rajasthan,State,1354,1504,1833,2435,1527,821.9,1.9,44.7
+Sikkim,State,0,0,26,12,15,7.0,2.2,3.8
+Tamil Nadu,State,782,1076,2082,4121,5793,771.7,7.5,50.8
+Telangana,State,5024,10303,15297,18236,27230,383.2,71.1,16.2
+Tripura,State,34,24,30,36,33,41.9,0.8,56.0
+Uttar Pradesh,State,11097,8829,10117,10794,11073,2388.8,4.6,54.0
+Uttarakhand,State,243,718,559,494,543,118.0,4.6,76.9
+West Bengal,State,712,513,401,309,282,997.2,0.3,67.5
+TOTAL STATE(S),Official total - States,49708,52430,64907,85603,101118,13641.9,7.4,31.6
+A&N Islands,Union Territory,5,8,28,47,28,4.0,6.9,92.3
+Chandigarh,Union Territory,17,15,27,23,116,12.5,9.3,79.3
+D&N Haveli and Daman & Diu,Union Territory,3,5,5,6,5,13.9,0.4,57.1
+Delhi,Union Territory,168,356,685,407,404,218.8,1.8,77.8
+Jammu & Kashmir,Union Territory,120,154,173,185,114,137.3,0.8,42.6
+Ladakh,Union Territory,1,5,3,1,1,3.0,0.3,66.7
+Lakshadweep,Union Territory,3,1,1,1,0,0.7,0.0,
+Puducherry,Union Territory,10,0,64,147,142,17.0,8.4,28.0
+TOTAL UT(S),Official total - Union Territories,327,544,986,817,810,407.2,2.0,70.1
+TOTAL (ALL INDIA),Official total - All India,50035,52974,65893,86420,101928,14049.1,7.3,31.9

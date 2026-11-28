@@ -1,0 +1,2 @@
+dataset,column,count,mean,median,mode,mode_count,standard_deviation,variance,minimum,q1,q3,maximum,iqr,skewness,kurtosis
+processed news sample,priority,24168,7.373262164846078,8.0,8.0,1,0.8416625389519543,0.7083958294750501,1.0,7.0,8.0,9.0,1.0,-1.5516740872307515,3.917946689409849

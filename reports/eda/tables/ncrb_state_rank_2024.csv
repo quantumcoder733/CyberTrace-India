@@ -1,0 +1,37 @@
+state_ut,region_type,year,registered_cases,rank_within_year
+Telangana,State,2024,27230,1.0
+Karnataka,State,2024,21993,2.0
+Uttar Pradesh,State,2024,11073,3.0
+Maharashtra,State,2024,9922,4.0
+Bihar,State,2024,6380,5.0
+Tamil Nadu,State,2024,5793,6.0
+Kerala,State,2024,2962,7.0
+Andhra Pradesh,State,2024,2528,8.0
+Odisha,State,2024,2501,9.0
+Haryana,State,2024,1815,10.0
+Gujarat,State,2024,1592,11.0
+Rajasthan,State,2024,1527,12.0
+Jharkhand,State,2024,1423,13.0
+Madhya Pradesh,State,2024,1081,14.0
+Punjab,State,2024,888,15.0
+Chhattisgarh,State,2024,660,16.0
+Uttarakhand,State,2024,543,17.0
+Assam,State,2024,408,18.0
+Delhi,Union Territory,2024,404,19.0
+West Bengal,State,2024,282,20.0
+Himachal Pradesh,State,2024,148,21.0
+Puducherry,Union Territory,2024,142,22.0
+Chandigarh,Union Territory,2024,116,23.0
+Jammu & Kashmir,Union Territory,2024,114,24.0
+Meghalaya,State,2024,97,25.0
+Arunachal Pradesh,State,2024,78,26.0
+Goa,State,2024,77,27.0
+Mizoram,State,2024,50,28.0
+Tripura,State,2024,33,29.0
+A&N Islands,Union Territory,2024,28,30.0
+Sikkim,State,2024,15,31.0
+Nagaland,State,2024,14,32.0
+D&N Haveli and Daman & Diu,Union Territory,2024,5,33.0
+Manipur,State,2024,5,33.0
+Ladakh,Union Territory,2024,1,35.0
+Lakshadweep,Union Territory,2024,0,36.0

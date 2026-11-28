@@ -1,0 +1,133 @@
+dataset,column,dtype,measurement_scale,unique_non_missing,missing_count,missing_pct,high_cardinality
+data/cities.csv,city,str,nominal / categorical,58,0,0.0,True
+data/cities.csv,articles_2023_2026,int64,ratio / count,44,0,0.0,False
+data/cities.csv,share_pct,float64,ratio / rate,38,0,0.0,False
+data/cities.csv,lift_vs_all_news,float64,ratio / rate,55,0,0.0,False
+data/continents.csv,continent,str,nominal / categorical,6,0,0.0,False
+data/continents.csv,articles_2023_2026,int64,ratio / count,6,0,0.0,False
+data/continents.csv,share_pct,float64,ratio / rate,6,0,0.0,False
+data/continents.csv,lift_vs_all_news,float64,ratio / rate,6,0,0.0,False
+data/countries.csv,country,str,nominal / categorical,31,0,0.0,False
+data/countries.csv,articles_2023_2026,int64,ratio / count,29,0,0.0,False
+data/countries.csv,share_pct,float64,ratio / rate,28,0,0.0,False
+data/countries.csv,lift_vs_all_news,float64,ratio / rate,29,0,0.0,False
+data/country_tone.csv,country,str,nominal / categorical,17,0,0.0,False
+data/country_tone.csv,labelled_articles,int64,ratio / count,16,0,0.0,False
+data/country_tone.csv,negative_pct_topic,float64,ratio / rate,16,0,0.0,False
+data/country_tone.csv,negative_pct_all_news,float64,ratio / rate,17,0,0.0,False
+data/country_trend.csv,country,str,nominal / categorical,25,0,0.0,False
+data/country_trend.csv,2019,float64,numeric; scale requires source definition,22,0,0.0,False
+data/country_trend.csv,2020,float64,numeric; scale requires source definition,23,0,0.0,False
+data/country_trend.csv,2021,float64,numeric; scale requires source definition,24,0,0.0,False
+data/country_trend.csv,2022,float64,numeric; scale requires source definition,24,0,0.0,False
+data/country_trend.csv,2023,float64,numeric; scale requires source definition,25,0,0.0,False
+data/country_trend.csv,2024,float64,numeric; scale requires source definition,25,0,0.0,False
+data/country_trend.csv,2025,float64,numeric; scale requires source definition,25,0,0.0,False
+data/country_trend.csv,2026_jan_jul,float64,numeric; scale requires source definition,25,0,0.0,False
+data/cybercrime-news-sample.csv,article_id,string,identifier,24600,0,0.0,True
+data/cybercrime-news-sample.csv,date,datetime64[us],temporal,2657,0,0.0,False
+data/cybercrime-news-sample.csv,month,str,temporal,91,0,0.0,False
+data/cybercrime-news-sample.csv,country,str,nominal / categorical,144,14103,57.329268292682926,False
+data/cybercrime-news-sample.csv,state,str,nominal / categorical,500,16638,67.63414634146342,True
+data/cybercrime-news-sample.csv,city,str,nominal / categorical,1174,17809,72.39430894308944,True
+data/cybercrime-news-sample.csv,continent,str,nominal / categorical,7,14033,57.04471544715447,False
+data/cybercrime-news-sample.csv,tone,str,ordinal / categorical,3,66,0.2682926829268293,False
+data/cybercrime-news-sample.csv,tone_label,str,ordinal / categorical,9,66,0.2682926829268293,False
+data/cybercrime-news-sample.csv,priority,float64,ordinal / categorical,9,432,1.75609756097561,False
+data/cybercrime-news-sample.csv,themes,str,nominal / categorical,2769,10397,42.264227642276424,True
+data/cybercrime-news-sample.csv,keywords,str,nominal / categorical,4104,13778,56.00813008130081,True
+data/cybercrime-news-sample.csv,organisations,str,nominal / categorical,8211,12891,52.40243902439025,True
+data/cybercrime-news-sample.csv,places,str,nominal / categorical,8248,12030,48.90243902439024,True
+data/cybercrime-news-sample.csv,matched_terms,str,nominal / categorical,278,0,0.0,False
+data/cybercrime-news-sample.csv,api_url,str,identifier,24600,0,0.0,True
+data/monthly.csv,month,str,temporal,91,0,0.0,False
+data/monthly.csv,articles,int64,ratio / count,86,0,0.0,False
+data/monthly.csv,all_news_articles,int64,ratio / count,91,0,0.0,False
+data/monthly.csv,per_10k_news,float64,numeric; scale requires source definition,84,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,period_start_year,Int64,ratio / count,1,2,33.33333333333333,False
+data/official/i4c_financial_fraud_aggregates.csv,period_end_year,Int64,ratio / count,1,2,33.33333333333333,False
+data/official/i4c_financial_fraud_aggregates.csv,as_of_date,str,temporal,1,4,66.66666666666666,False
+data/official/i4c_financial_fraud_aggregates.csv,source_system,str,nominal / categorical,2,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,measure,str,nominal / categorical,6,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,value,string,nominal / categorical,6,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,value_unit,str,nominal / categorical,4,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,qualifier,str,nominal / categorical,1,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,currency,str,nominal / categorical,1,3,50.0,False
+data/official/i4c_financial_fraud_aggregates.csv,source_text,str,nominal / categorical,6,0,0.0,False
+data/official/i4c_financial_fraud_aggregates.csv,source_url,str,identifier,1,0,0.0,False
+data/official/ncrb_crime_heads_2020_2024.csv,crime_head,str,nominal / categorical,35,0,0.0,False
+data/official/ncrb_crime_heads_2020_2024.csv,record_type,str,ordinal / categorical,3,0,0.0,False
+data/official/ncrb_crime_heads_2020_2024.csv,cases_2020,float64,ratio / count,29,5,14.285714285714285,False
+data/official/ncrb_crime_heads_2020_2024.csv,cases_2021,float64,ratio / count,29,5,14.285714285714285,False
+data/official/ncrb_crime_heads_2020_2024.csv,cases_2022,float64,ratio / count,29,5,14.285714285714285,False
+data/official/ncrb_crime_heads_2020_2024.csv,cases_2023,float64,ratio / count,25,5,14.285714285714285,False
+data/official/ncrb_crime_heads_2020_2024.csv,cases_2024,int64,ratio / count,32,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,state_ut,str,nominal / categorical,39,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,region_type,str,ordinal / categorical,5,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,cases_2020,int64,ratio / count,38,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,cases_2021,int64,ratio / count,36,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,cases_2022,int64,ratio / count,38,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,cases_2023,int64,ratio / count,38,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,cases_2024,int64,ratio / count,38,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,population_2024_lakhs,float64,ratio / count,38,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,crime_rate_2024_per_lakh,float64,ratio / rate,30,0,0.0,False
+data/official/ncrb_state_wise_2020_2024.csv,chargesheeting_rate_2024,float64,ratio / rate,37,2,5.128205128205128,False
+data/organisations.csv,organisation,str,nominal / categorical,60,0,0.0,True
+data/organisations.csv,articles_2023_2026,int64,ratio / count,57,0,0.0,False
+data/patent_cpc.csv,cpc_class,str,nominal / categorical,4,0,0.0,False
+data/patent_cpc.csv,families_2015_2024,int64,ratio / count,3,0,0.0,False
+data/patent_offices.csv,office,str,nominal / categorical,11,0,0.0,False
+data/patent_offices.csv,families_2015_2024,int64,ratio / count,6,0,0.0,False
+data/patents_by_year.csv,year,int64,temporal,19,0,0.0,False
+data/patents_by_year.csv,patent_families,int64,ratio / count,9,0,0.0,False
+data/patents_by_year.csv,all_patent_families,int64,ratio / count,19,0,0.0,False
+data/processed/cybercrime_cleaned.csv,article_id,string,identifier,24600,0,0.0,True
+data/processed/cybercrime_cleaned.csv,date,datetime64[us],temporal,2657,0,0.0,False
+data/processed/cybercrime_cleaned.csv,month,str,temporal,91,0,0.0,False
+data/processed/cybercrime_cleaned.csv,country,str,nominal / categorical,144,14103,57.329268292682926,False
+data/processed/cybercrime_cleaned.csv,state,str,nominal / categorical,500,16638,67.63414634146342,True
+data/processed/cybercrime_cleaned.csv,city,str,nominal / categorical,1174,17809,72.39430894308944,True
+data/processed/cybercrime_cleaned.csv,continent,str,nominal / categorical,7,14033,57.04471544715447,False
+data/processed/cybercrime_cleaned.csv,tone,str,ordinal / categorical,3,66,0.2682926829268293,False
+data/processed/cybercrime_cleaned.csv,tone_label,str,ordinal / categorical,9,66,0.2682926829268293,False
+data/processed/cybercrime_cleaned.csv,priority,float64,ordinal / categorical,9,432,1.75609756097561,False
+data/processed/cybercrime_cleaned.csv,themes,str,nominal / categorical,2769,10397,42.264227642276424,True
+data/processed/cybercrime_cleaned.csv,keywords,str,nominal / categorical,4104,13778,56.00813008130081,True
+data/processed/cybercrime_cleaned.csv,organisations,str,nominal / categorical,8211,12891,52.40243902439025,True
+data/processed/cybercrime_cleaned.csv,places,str,nominal / categorical,8248,12030,48.90243902439024,True
+data/processed/cybercrime_cleaned.csv,matched_terms,str,nominal / categorical,278,0,0.0,False
+data/processed/cybercrime_cleaned.csv,api_url,str,identifier,24600,0,0.0,True
+data/processed/cybercrime_cleaned.csv,date_raw,str,temporal,2657,0,0.0,False
+data/processed/cybercrime_cleaned.csv,priority_parse_invalid,bool,binary,1,0,0.0,False
+data/processed/cybercrime_cleaned.csv,date_parse_invalid,bool,binary,1,0,0.0,False
+data/processed/cybercrime_cleaned.csv,year,int64,temporal,8,0,0.0,False
+data/processed/cybercrime_cleaned.csv,month_num,int64,numeric; scale requires source definition,12,0,0.0,False
+data/processed/cybercrime_cleaned.csv,day,int64,numeric; scale requires source definition,31,0,0.0,False
+data/processed/cybercrime_cleaned.csv,weekday,str,temporal,7,0,0.0,False
+data/processed/cybercrime_cleaned.csv,month_mismatch,bool,binary,1,0,0.0,False
+data/research_by_year.csv,year,int64,temporal,26,0,0.0,False
+data/research_by_year.csv,papers,int64,ratio / count,26,0,0.0,False
+data/research_by_year.csv,all_papers,int64,ratio / count,26,0,0.0,False
+data/research_by_year.csv,per_10k_papers,float64,numeric; scale requires source definition,22,0,0.0,False
+data/states_india.csv,state,str,nominal / categorical,35,0,0.0,False
+data/states_india.csv,articles_2023_2026,int64,ratio / count,33,0,0.0,False
+data/states_india.csv,share_pct,float64,ratio / rate,32,0,0.0,False
+data/states_india.csv,lift_vs_country_news,float64,ratio / rate,33,0,0.0,False
+data/states_us.csv,state,str,nominal / categorical,49,0,0.0,False
+data/states_us.csv,articles_2023_2026,int64,ratio / count,40,0,0.0,False
+data/states_us.csv,share_pct,float64,ratio / rate,40,0,0.0,False
+data/states_us.csv,lift_vs_country_news,float64,ratio / rate,45,0,0.0,False
+data/themes.csv,theme,str,nominal / categorical,182,0,0.0,True
+data/themes.csv,articles_2023_2026,int64,ratio / count,141,0,0.0,False
+data/themes.csv,share_pct,float64,ratio / rate,90,0,0.0,False
+data/themes.csv,lift_vs_all_news,float64,ratio / rate,177,0,0.0,False
+data/tone_by_year.csv,year,int64,temporal,8,0,0.0,False
+data/tone_by_year.csv,tone,str,ordinal / categorical,3,0,0.0,False
+data/tone_by_year.csv,articles,int64,ratio / count,24,0,0.0,False
+data/top_papers.csv,title,str,nominal / categorical,24,0,0.0,False
+data/top_papers.csv,year,int64,temporal,13,0,0.0,False
+data/top_papers.csv,venue,str,nominal / categorical,19,0,0.0,False
+data/top_papers.csv,citations,int64,ratio / count,21,0,0.0,False
+data/top_papers.csv,doi,str,identifier,22,2,8.0,False
+data/top_papers.csv,first_author,str,nominal / categorical,23,0,0.0,False
+data/top_papers.csv,n_authors,int64,ratio / count,5,0,0.0,False

@@ -1,0 +1,850 @@
+[
+  {
+    "actual_tone": "negative",
+    "date": "2025-01-02",
+    "metadata": {
+      "article_id": "68187f41661375d1a5a60984",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cyber crime"
+    },
+    "explanation": {
+      "article_id": "68187f41661375d1a5a60984",
+      "predicted_source_tone": "neutral",
+      "decision_scores": {
+        "negative": 0.03702898109071706,
+        "neutral": 0.19632664134093414,
+        "positive": -0.23865779408093343
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -3.023608959364447,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 2.4516977773354944
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": 0.7772255001537431
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.14526850734038702
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.1294884157681409
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.021198719186552757
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cyber crime",
+          "contribution": -0.23099599287156497
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.0739473262073721
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "negative",
+    "date": "2025-01-09",
+    "metadata": {
+      "article_id": "69bc1cb5edbbccf9199e5ca4",
+      "themes": "cybersecurity threats and solutions",
+      "keywords": "cyber attacks",
+      "matched_terms": "cybercriminals"
+    },
+    "explanation": {
+      "article_id": "69bc1cb5edbbccf9199e5ca4",
+      "predicted_source_tone": "neutral",
+      "decision_scores": {
+        "negative": 0.009431552171469265,
+        "neutral": 0.26558796771088033,
+        "positive": -0.24576448514281354
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -3.023608959364447,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "keywords::cyber attacks",
+          "contribution": 2.1994138774432104
+        },
+        {
+          "feature": "themes::cybersecurity threats and solutions",
+          "contribution": 1.7342022197120484
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.14526850734038702
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.1294884157681409
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.021198719186552757
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cybercriminals",
+          "contribution": -0.8664274861676404
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.0739473262073721
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "negative",
+    "date": "2025-01-01",
+    "metadata": {
+      "article_id": "68430bd0210ca338ebb9ec7c",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "68430bd0210ca338ebb9ec7c",
+      "predicted_source_tone": "positive",
+      "decision_scores": {
+        "negative": -0.12804417416157393,
+        "neutral": -0.13871590891570929,
+        "positive": -0.0736181661587933
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": 0.06277764586317677,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": 0.09756315873135755
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.06285815628970713
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.026341300148969266
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.006499380986684241
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.004873248291767076
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": -0.19555088187114486
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": -0.13898017459931047
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "negative",
+    "date": "2025-01-02",
+    "metadata": {
+      "article_id": "67b2f16168916ca487462eda",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "67b2f16168916ca487462eda",
+      "predicted_source_tone": "positive",
+      "decision_scores": {
+        "negative": -0.10259567756501523,
+        "neutral": -0.22083412488409904,
+        "positive": -0.09364368073998827
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": 0.06277764586317677,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": 0.09756315873135755
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.02797451076724119
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.026341300148969266
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.01973137923303803
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.006499380986684241
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": -0.19555088187114486
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": -0.13898017459931047
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "neutral",
+    "date": "2025-01-31",
+    "metadata": {
+      "article_id": "6842f2fbabe0f693251b0b3c",
+      "themes": "political scandals and controversies",
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "6842f2fbabe0f693251b0b3c",
+      "predicted_source_tone": "negative",
+      "decision_scores": {
+        "negative": -0.0777022436828367,
+        "neutral": -0.5885895652859938,
+        "positive": -0.34130153462766766
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -0.19580521989115854,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 0.1767826047267701
+        },
+        {
+          "feature": "themes::political scandals and controversies",
+          "contribution": 0.0931033400541153
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.030251580810581154
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": -0.12234421979536582
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": -0.034232194207680526
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.01630050001079926
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": -0.009157635369299116
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "neutral",
+    "date": "2025-02-02",
+    "metadata": {
+      "article_id": "682e1b8499cad2df48752441",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "682e1b8499cad2df48752441",
+      "predicted_source_tone": "negative",
+      "decision_scores": {
+        "negative": 0.02003344612240185,
+        "neutral": -0.20469996072575514,
+        "positive": -0.21388667708901168
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -0.19580521989115854,
+      "active_feature_count": 8,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 0.1767826047267701
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": 0.1287130677930991
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.054511468028970854
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.011280296148372459
+        },
+        {
+          "feature": "calendar__month_sin",
+          "contribution": 0.009058388045459312
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": -0.12234421979536582
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": -0.034232194207680526
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": -0.00793074472606508
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "neutral",
+    "date": "2025-01-06",
+    "metadata": {
+      "article_id": "6a2eed9883fc01faba6716f8",
+      "themes": null,
+      "keywords": "computer crime units",
+      "matched_terms": "cyber crime"
+    },
+    "explanation": {
+      "article_id": "6a2eed9883fc01faba6716f8",
+      "predicted_source_tone": "positive",
+      "decision_scores": {
+        "negative": -0.3616615471726654,
+        "neutral": -6.188081114999677,
+        "positive": 0.16772117022564753
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": 0.06277764586317677,
+      "active_feature_count": 6,
+      "supporting_features": [
+        {
+          "feature": "keywords::computer crime units",
+          "contribution": 0.2804341516045143
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.026341300148969266
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.006499380986684241
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "tag_missing__themes",
+          "contribution": -0.13898017459931047
+        },
+        {
+          "feature": "matched_terms::cyber crime",
+          "contribution": -0.04745095460958761
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.02190017916879894
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "neutral",
+    "date": "2025-01-22",
+    "metadata": {
+      "article_id": "68187e5c661375d1a55d95bb",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "68187e5c661375d1a55d95bb",
+      "predicted_source_tone": "positive",
+      "decision_scores": {
+        "negative": -0.12804417416157393,
+        "neutral": -0.13871590891570929,
+        "positive": -0.0736181661587933
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": 0.06277764586317677,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": 0.09756315873135755
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.06285815628970713
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.026341300148969266
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.006499380986684241
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.004873248291767076
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": -0.19555088187114486
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": -0.13898017459931047
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "positive",
+    "date": "2025-01-02",
+    "metadata": {
+      "article_id": "6a2a959e5cefb83fe81ad672",
+      "themes": "cybercrime laws and digital forensics",
+      "keywords": "cyberstalking enforcement; computer fraud statutes; data breach investigations",
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "6a2a959e5cefb83fe81ad672",
+      "predicted_source_tone": "negative",
+      "decision_scores": {
+        "negative": 0.8264825116574043,
+        "neutral": -4.3009199724264935,
+        "positive": -0.8850629348348736
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -0.19580521989115854,
+      "active_feature_count": 9,
+      "supporting_features": [
+        {
+          "feature": "themes::cybercrime laws and digital forensics",
+          "contribution": 0.8709659715021946
+        },
+        {
+          "feature": "keywords::data breach investigations",
+          "contribution": 0.18123934459324084
+        },
+        {
+          "feature": "keywords::computer fraud statutes",
+          "contribution": 0.17827632751002603
+        },
+        {
+          "feature": "keywords::cyberstalking enforcement",
+          "contribution": 0.00409221813682715
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": -0.12234421979536582
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": -0.034232194207680526
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": -0.030251580810581154
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.01630050001079926
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": -0.009157635369299116
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "positive",
+    "date": "2025-01-02",
+    "metadata": {
+      "article_id": "69e8601e5cfa3e5ba5ef75ec",
+      "themes": "network security policy development and enforcement",
+      "keywords": null,
+      "matched_terms": "cybercriminals"
+    },
+    "explanation": {
+      "article_id": "69e8601e5cfa3e5ba5ef75ec",
+      "predicted_source_tone": "negative",
+      "decision_scores": {
+        "negative": 0.6132963882046027,
+        "neutral": -1.528156021004342,
+        "positive": -0.7504420159088088
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -0.19580521989115854,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "themes::network security policy development and enforcement",
+          "contribution": 0.5221837626506398
+        },
+        {
+          "feature": "matched_terms::cybercriminals",
+          "contribution": 0.20007715111671143
+        },
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 0.1767826047267701
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": -0.034232194207680526
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": -0.030251580810581154
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.01630050001079926
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": -0.009157635369299116
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "positive",
+    "date": "2025-01-07",
+    "metadata": {
+      "article_id": "68188181661375d1a5545c12",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "68188181661375d1a5545c12",
+      "predicted_source_tone": "neutral",
+      "decision_scores": {
+        "negative": -0.0992747686242332,
+        "neutral": -0.07871360555700502,
+        "positive": -0.10459577964191599
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -3.023608959364447,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 2.4516977773354944
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": 0.7772255001537431
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.14526850734038702
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.1294884157681409
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.05117313815200939
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": -0.6481567590965984
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "positive",
+    "date": "2025-01-10",
+    "metadata": {
+      "article_id": "68430e09210ca338eb209fc4",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cyber crime"
+    },
+    "explanation": {
+      "article_id": "68430e09210ca338eb209fc4",
+      "predicted_source_tone": "neutral",
+      "decision_scores": {
+        "negative": 0.09753214271187935,
+        "neutral": 0.15392920296782897,
+        "positive": -0.2946068156154158
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -3.023608959364447,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 2.4516977773354944
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": 0.7772255001537431
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.14526850734038702
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.1294884157681409
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cyber crime",
+          "contribution": -0.23099599287156497
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.0739473262073721
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": -0.021198719186552757
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "negative",
+    "date": "2025-01-01",
+    "metadata": {
+      "article_id": "415623b23a8c94d870138158",
+      "themes": "cybercrime laws and digital forensics; public safety technology and surveillance",
+      "keywords": "computer fraud statutes",
+      "matched_terms": "online fraud"
+    },
+    "explanation": {
+      "article_id": "415623b23a8c94d870138158",
+      "predicted_source_tone": "negative",
+      "decision_scores": {
+        "negative": 0.6082330000314878,
+        "neutral": -3.0716220855689658,
+        "positive": -0.6769541055306434
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -0.19580521989115854,
+      "active_feature_count": 8,
+      "supporting_features": [
+        {
+          "feature": "themes::cybercrime laws and digital forensics",
+          "contribution": 0.50950650889302
+        },
+        {
+          "feature": "keywords::computer fraud statutes",
+          "contribution": 0.3170120475246082
+        },
+        {
+          "feature": "themes::public safety technology and surveillance",
+          "contribution": 0.2827373373628049
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::online fraud",
+          "contribution": -0.18982726686286774
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": -0.06797468632870553
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": -0.034232194207680526
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": -0.009157635369299116
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.004025891089233599
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "neutral",
+    "date": "2025-11-27",
+    "metadata": {
+      "article_id": "6931364c72115e88cff215b0",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cyber crime"
+    },
+    "explanation": {
+      "article_id": "6931364c72115e88cff215b0",
+      "predicted_source_tone": "neutral",
+      "decision_scores": {
+        "negative": 0.02591821072755693,
+        "neutral": 0.17587304134917936,
+        "positive": -0.2287378595791363
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": -3.023608959364447,
+      "active_feature_count": 8,
+      "supporting_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": 2.4516977773354944
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": 0.7772255001537431
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.1294884157681409
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.07263425367019351
+        },
+        {
+          "feature": "calendar__month_sin",
+          "contribution": 0.05218065367843834
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "matched_terms::cyber crime",
+          "contribution": -0.23099599287156497
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": -0.0739473262073721
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  },
+  {
+    "actual_tone": "positive",
+    "date": "2025-01-01",
+    "metadata": {
+      "article_id": "6a2ac576c37f6c5e66f4ee50",
+      "themes": null,
+      "keywords": null,
+      "matched_terms": "cybercrime"
+    },
+    "explanation": {
+      "article_id": "6a2ac576c37f6c5e66f4ee50",
+      "predicted_source_tone": "positive",
+      "decision_scores": {
+        "negative": -0.12804417416157393,
+        "neutral": -0.13871590891570929,
+        "positive": -0.0736181661587933
+      },
+      "decision_scores_are_probabilities": false,
+      "predicted_class_intercept": 0.06277764586317677,
+      "active_feature_count": 7,
+      "supporting_features": [
+        {
+          "feature": "matched_terms::cybercrime",
+          "contribution": 0.09756315873135755
+        },
+        {
+          "feature": "calendar__weekday_sin",
+          "contribution": 0.06285815628970713
+        },
+        {
+          "feature": "calendar__year_standardized",
+          "contribution": 0.026341300148969266
+        },
+        {
+          "feature": "calendar__month_cos",
+          "contribution": 0.006499380986684241
+        },
+        {
+          "feature": "calendar__weekday_cos",
+          "contribution": 0.004873248291767076
+        }
+      ],
+      "opposing_features": [
+        {
+          "feature": "tag_missing__keywords",
+          "contribution": -0.19555088187114486
+        },
+        {
+          "feature": "tag_missing__themes",
+          "contribution": -0.13898017459931047
+        }
+      ],
+      "confidence_caveat": "Decision scores are uncalibrated margins, not probabilities. Source tone labels are weak labels; neutral-class test support was only 37.",
+      "model_limitation": "This reproduces source-provided tone metadata; it is not validated sentiment analysis, cybercrime prediction, or fraud detection."
+    }
+  }
+]

@@ -1,0 +1,121 @@
+class,direction,rank,feature,coefficient
+negative,positive,1,keywords::malware obfuscation,2.9718228806621547
+negative,positive,2,keywords::vpn logging,2.676570373186172
+negative,positive,3,themes::cryptojacking techniques,2.6320431091103824
+negative,positive,4,keywords::pact enforcement,2.5846250119578245
+negative,positive,5,keywords::predictive banking apps,2.5404122801468443
+negative,positive,6,keywords::consumer fraud education,2.5170050506636925
+negative,positive,7,keywords::vpn client software,2.489187384858765
+negative,positive,8,keywords::device encryption tools,2.416524034957949
+negative,positive,9,themes::workforce reductions and layoff announcements,2.393012688600775
+negative,positive,10,keywords::unauthorized card monitoring,2.3767936808353642
+negative,positive,11,keywords::vpn legal compliance,2.3757913551985643
+negative,positive,12,keywords::biometric phone locks,2.333218521005681
+negative,positive,13,keywords::fraud risk analyzers,2.301936817837772
+negative,positive,14,themes::human rights advocacy reports,2.2947737743342045
+negative,positive,15,keywords::database breach warnings,2.2862382787445026
+negative,positive,16,keywords::ransomware incident study,2.21521363780931
+negative,positive,17,keywords::ransomware backup strategies,2.202756626086958
+negative,positive,18,themes::data breach notification systems,2.1628186454145375
+negative,positive,19,keywords::intrusion detection ai,2.1233449490769845
+negative,positive,20,themes::digital abuse and online exploitation,2.115333615033749
+negative,negative,1,keywords::agreement ratification,-3.2615845049196244
+negative,negative,2,keywords::medical id protection,-3.198268282441621
+negative,negative,3,keywords::encryption protocols,-3.1932527240472344
+negative,negative,4,themes::cloud storage access control and identity management,-2.705187742087098
+negative,negative,5,keywords::virtual assistants banking,-2.681077459869289
+negative,negative,6,keywords::behavioral analytics banking,-2.635424664100477
+negative,negative,7,keywords::privacy frameworks,-2.6313486332683986
+negative,negative,8,themes::software-defined networking (sdn) security,-2.61240895668736
+negative,negative,9,keywords::issuance fraud prevention,-2.5213028552990133
+negative,negative,10,keywords::mfa solution reviews,-2.5196828837100003
+negative,negative,11,keywords::always-on vpn,-2.415682436254841
+negative,negative,12,keywords::online stalking,-2.2902671134593877
+negative,negative,13,themes::professional indemnity insurance,-2.274874172582035
+negative,negative,14,keywords::constrained device security,-2.215391973030665
+negative,negative,15,themes::credit monitoring services for fraud detection,-2.0808849603821074
+negative,negative,16,themes::data breach prevention mechanisms,-2.03553443441835
+negative,negative,17,keywords::fraud analytics,-2.023439471712337
+negative,negative,18,themes::enterprise cloud backup and disaster recovery,-1.9797220219827718
+negative,negative,19,themes::anomaly detection algorithms,-1.9571755054211608
+negative,negative,20,themes::parent-child communication strategies,-1.952019332690171
+neutral,positive,1,keywords::cybersecurity measures,6.192433010767854
+neutral,positive,2,themes::hardware hacking & firmware exploits,6.001082290054671
+neutral,positive,3,keywords::malware eradication,5.32699351986989
+neutral,positive,4,themes::government emergency management systems,4.543361516471282
+neutral,positive,5,themes::government human rights protections,4.367392574573148
+neutral,positive,6,keywords::constrained device security,4.140692608786971
+neutral,positive,7,keywords::malicious installer,4.0895565742647095
+neutral,positive,8,keywords::network forensics,3.975934024046604
+neutral,positive,9,keywords::undisclosed vulnerability,3.8784054779666506
+neutral,positive,10,keywords::phishing detection,3.8187898224272203
+neutral,positive,11,keywords::gdpr compliance measures,3.547387805509058
+neutral,positive,12,themes::entertainment and media law,3.4908484788044696
+neutral,positive,13,themes::government legal compliance and auditing,3.403979141302362
+neutral,positive,14,keywords::threat feed integration,3.322698085528658
+neutral,positive,15,themes::cloud storage access control and identity management,3.227043384852169
+neutral,positive,16,themes::civil rights and liberties debates,2.7537355563239494
+neutral,positive,17,themes::crisis management in governance,2.6672957082570368
+neutral,positive,18,keywords::malware traffic patterns,2.518227213783889
+neutral,positive,19,keywords::cybersecurity regulations,2.513232670921922
+neutral,positive,20,keywords::critical infrastructure cybersecurity,2.483615873419729
+neutral,negative,1,keywords::threat intelligence gathering,-4.547323090159409
+neutral,negative,2,themes::government public safety protocols,-4.421034098398114
+neutral,negative,3,themes::network incident response strategies,-4.341048941530201
+neutral,negative,4,themes::government science and technology policy,-4.281529731204112
+neutral,negative,5,keywords::computer crime units,-4.067533927737654
+neutral,negative,6,keywords::angler phishing,-3.6945651090180736
+neutral,negative,7,themes::law enforcement technology & equipment,-3.58598101412206
+neutral,negative,8,keywords::cyberstalking enforcement,-3.5254389876685996
+neutral,negative,9,themes::public administration challenges,-2.9900003341566914
+neutral,negative,10,keywords::malware obfuscation,-2.9655828623806832
+neutral,negative,11,keywords::ransomware incidents,-2.9434972576692844
+neutral,negative,12,matched_terms::cyber scams,-2.8440404856246384
+neutral,negative,13,themes::phishing scam prevention guides,-2.786405260834495
+neutral,negative,14,matched_terms::online scam,-2.760730645648394
+neutral,negative,15,keywords::malicious macro,-2.5988138852150398
+neutral,negative,16,keywords::malware signature detection,-2.452010045513336
+neutral,negative,17,matched_terms::cyber fraud,-2.4510303157722237
+neutral,negative,18,matched_terms::online scams,-2.220792660916584
+neutral,negative,19,themes::government public records management,-2.103941272336195
+neutral,negative,20,themes::crime prevention strategies and community programs,-2.093639101227608
+positive,positive,1,keywords::agreement ratification,4.863598123370021
+positive,positive,2,keywords::encryption protocols,4.76711938621793
+positive,positive,3,keywords::medical id protection,3.977506349018133
+positive,positive,4,keywords::always-on vpn,3.6579206036020557
+positive,positive,5,keywords::virtual assistants banking,3.384694824938933
+positive,positive,6,keywords::privacy frameworks,3.1922573028380605
+positive,positive,7,keywords::issuance fraud prevention,3.149730656328829
+positive,positive,8,themes::professional indemnity insurance,3.0088756961870797
+positive,positive,9,keywords::mfa solution reviews,2.9425466230499717
+positive,positive,10,keywords::fraud analytics,2.8657317678543537
+positive,positive,11,themes::software-defined networking (sdn) security,2.8451642407829913
+positive,positive,12,keywords::behavioral analytics banking,2.822487158219025
+positive,positive,13,themes::credit monitoring services for fraud detection,2.504267163253671
+positive,positive,14,keywords::online stalking,2.360974060324245
+positive,positive,15,themes::enterprise cloud backup and disaster recovery,2.3554175444055208
+positive,positive,16,themes::data breach prevention mechanisms,2.3327135942327932
+positive,positive,17,themes::anomaly detection algorithms,2.3236514239287254
+positive,positive,18,themes::public administration challenges,2.2813244470461775
+positive,positive,19,keywords::shared secrets management,2.176663531875216
+positive,positive,20,themes::human resource and workforce risk management,2.1322730278714315
+positive,negative,1,keywords::consumer fraud education,-3.6186170083066513
+positive,negative,2,keywords::pact enforcement,-3.612443830231856
+positive,negative,3,keywords::malware obfuscation,-3.455689382851244
+positive,negative,4,themes::workforce reductions and layoff announcements,-3.4510555626793344
+positive,negative,5,keywords::vpn client software,-3.4400471426688437
+positive,negative,6,keywords::vpn logging,-3.3779840795624323
+positive,negative,7,keywords::vpn legal compliance,-3.1729988696254474
+positive,negative,8,keywords::fraud risk analyzers,-3.0126478762189497
+positive,negative,9,keywords::device encryption tools,-3.006742784908906
+positive,negative,10,keywords::predictive banking apps,-2.954366779371044
+positive,negative,11,keywords::cloud firewall,-2.9355365449574014
+positive,negative,12,keywords::ransomware incident study,-2.927328957163033
+positive,negative,13,themes::malware development & distribution,-2.8469061193767824
+positive,negative,14,keywords::intrusion detection ai,-2.803129613973132
+positive,negative,15,keywords::ransomware backup strategies,-2.769724414746642
+positive,negative,16,keywords::biometric phone locks,-2.6597352910521312
+positive,negative,17,keywords::vpn concentrators,-2.6574573500829493
+positive,negative,18,themes::cybersecurity and cyber warfare,-2.6435027368133848
+positive,negative,19,keywords::unauthorized card monitoring,-2.5797209545376565
+positive,negative,20,keywords::database breach warnings,-2.5648280149861935

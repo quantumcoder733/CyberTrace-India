@@ -1,0 +1,21 @@
+table,year,check,calculated_value,published_value,matches
+state_wise,2020,State jurisdiction sum,49708.0,49708.0,True
+state_wise,2020,Union Territory jurisdiction sum,327.0,327.0,True
+state_wise,2020,State + UT subtotals equal All India,50035.0,50035.0,True
+state_wise,2021,State jurisdiction sum,52430.0,52430.0,True
+state_wise,2021,Union Territory jurisdiction sum,544.0,544.0,True
+state_wise,2021,State + UT subtotals equal All India,52974.0,52974.0,True
+state_wise,2022,State jurisdiction sum,64907.0,64907.0,True
+state_wise,2022,Union Territory jurisdiction sum,986.0,986.0,True
+state_wise,2022,State + UT subtotals equal All India,65893.0,65893.0,True
+state_wise,2023,State jurisdiction sum,85603.0,85603.0,True
+state_wise,2023,Union Territory jurisdiction sum,817.0,817.0,True
+state_wise,2023,State + UT subtotals equal All India,86420.0,86420.0,True
+state_wise,2024,State jurisdiction sum,101118.0,101118.0,True
+state_wise,2024,Union Territory jurisdiction sum,810.0,810.0,True
+state_wise,2024,State + UT subtotals equal All India,101928.0,101928.0,True
+crime_heads,2020,Section subtotals equal All India,50035.0,50035.0,True
+crime_heads,2021,Section subtotals equal All India,52974.0,52974.0,True
+crime_heads,2022,Section subtotals equal All India,65893.0,65893.0,True
+crime_heads,2023,Section subtotals equal All India,86420.0,86420.0,True
+crime_heads,2024,Section subtotals equal All India,101928.0,101928.0,True
